@@ -8,3 +8,5 @@
 
 Teste anterior, não publicado: "Frete grátis não existe" (texto animado simples).
 | 12/12/2026 | 20:15 | Imposto no presente de Natal (substituiu o reel repetido "Vendi R$ 100") | Ranking com contagem + barra empilhada | Trap épica (trilha5) | Impostômetro via levantamento FurtadoNemer, dez/2025 |
+| 14/12/2026 | 12:15 | Salário mínimo 2027 (R$ 1.743, previsão) e o INSS do MEI | A contra B (colunas 2026 x 2027) + blocos da conta | Piano lo-fi com groove (trilha6) | INPC nov/2026 (IBGE) via Exame; DAS MEI 2026 R$ 81,05 (Agência Brasil) |
+| 14/12/2026 | 20:15 | Natal 2026: mito ou verdade (vendas +0,4%, roupas x supermercado, ticket on-line menor) | Mito ou verdade (carimbo) + barras de setor | House festivo com sinos (trilha7) | CNC dez/2026 (E-Commerce Brasil, Central do Varejo); Abiacom (ACIA) |
