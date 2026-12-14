@@ -35,3 +35,16 @@ ffmpeg -loop 1 -framerate 30 -t 0.0333 -i capa.png -i final.mp4 -filter_complex 
 
 ## Depois de entregar
 Anote em `reels_log.md` a data, o horário, o tema, o formato da animação, o estilo da trilha e as fontes usadas.
+
+
+## PADRÃO 3.0 (aprovado pelo Victor em 14/12/2026) — vale acima de tudo neste arquivo
+Exemplo de referência: `exemplos_padrao3/exemplo_ceia.mp4` e o código `exemplos_padrao3/Meio.tsx` (cenas Ceia e Janeiro) + `exemplos_padrao3/trilha_meio.py`. Copie Meio.tsx para src/ do projeto e use os componentes (T, Out, Count, Src, Shell) como base.
+1. **Visual:** o dos reels do perfil (Background, Header com barra de progresso, Sweep, EndCard) — fundo escuro, números grandes, gráficos que se montam. 30 a 40 segundos. Conteúdo descido ~170 px (não deixar a metade de baixo vazia); nada importante abaixo de y=1500.
+2. **Tempo de leitura:** cada frase entra (fade + leve subida, 12 quadros) e FICA PARADA. Tempo na tela ≥ 1 s a cada 3 palavras + 2 s (na prática 5 a 9 s por cena). Uma frase + um número por cena; detalhes vão para a legenda. Nunca texto palavra por palavra, nunca frase saindo antes de dar para ler duas vezes.
+3. **Movimento em volta do texto:** números contando, barras, anéis de %, cartões entrando, zoom leve contínuo. Sem glitch, partículas e efeitos pesados (no máximo 1 momento de impacto por reel).
+4. **Tom descontraído:** gancho com pergunta ou provocação ("Chuta aí nos comentários"), uma tirada de humor de empresário no meio, "DICA DE EMPRESÁRIO" no fim. Nunca citar nem mostrar a loja SKG.
+5. **Fechamento:** pedido simples — "Marca quem…" ou "Manda pra quem…".
+6. **Temas:** atuais e que mexem no bolso; nota ≥ 18/25 (bolso, até 72 h, número surpreendente, gera opinião, imagem forte). Números conferidos em fonte oficial ou imprensa séria, fonte pequena na tela (y≈1480).
+7. **Trilha:** composta por código, leve e com groove (sinos, piano elétrico, marimba, lo-fi, house leve), estilo diferente entre os 2 reels do dia; efeitos sonoros nos momentos de entrada (pop, tick no contador, ding, caixa registradora, whoosh nas trocas).
+8. **Revisão:** confira quadros de cada cena com remotion still e a ferramenta Read; depois do render, procure quadros com defeito; se houver, renderize de novo com --concurrency=1 --gl=swangle.
+9. Capa: JPEG de um quadro do gancho (ex.: 2,5 s) como `HHhMM_reel_capa.jpg`. Exportação: libx264 crf 21, aac 160k, +faststart.
