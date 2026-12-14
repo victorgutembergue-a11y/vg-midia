@@ -5,5 +5,7 @@
  {"id": "P3", "tipo": "carrossel", "hora_prevista": "12:00", "publicado_em": "2026-12-14T12:02:24-03:00", "instagram_media_id": "18145684567624626", "facebook_post_id": null, "status": "publicado"},
  {"id": "R1", "tipo": "reel", "hora_prevista": "12:15", "publicado_em": "2026-12-14T12:02:24-03:00", "instagram_media_id": "18030254516870576", "facebook_post_id": null, "status": "publicado"},
  {"id": "S2", "tipo": "story", "hora_prevista": "13:00", "publicado_em": "2026-12-14T13:00:09-03:00", "instagram_media_id": "18174326743477771", "facebook_post_id": null, "status": "publicado"},
- {"id": "P5", "tipo": "post", "hora_prevista": "19:30", "publicado_em": "2026-12-14T19:30:11-03:00", "instagram_media_id": "18122404151106876", "facebook_post_id": null, "status": "publicado"}
+ {"id": "P5", "tipo": "post", "hora_prevista": "19:30", "publicado_em": "2026-12-14T19:30:11-03:00", "instagram_media_id": "18122404151106876", "facebook_post_id": null, "status": "publicado"},
+ {"id": "S3", "tipo": "story", "hora_prevista": "20:00", "publicado_em": "2026-12-14T20:01:26-03:00", "instagram_media_id": "18001915743023445", "facebook_post_id": null, "status": "publicado"},
+ {"id": "R2", "tipo": "reel", "hora_prevista": "20:15", "publicado_em": "2026-12-14T20:01:26-03:00", "instagram_media_id": "18133065373958481", "facebook_post_id": null, "status": "publicado"}
 ]
