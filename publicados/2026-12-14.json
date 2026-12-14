@@ -3,5 +3,6 @@
  {"id": "P2", "tipo": "post", "hora_prevista": "08:00", "publicado_em": "2026-12-14T08:00:49-03:00", "instagram_media_id": "18124199651001239", "facebook_post_id": null, "status": "publicado"},
  {"id": "S1", "tipo": "story", "hora_prevista": "09:00", "publicado_em": "2026-12-14T09:00:24-03:00", "instagram_media_id": "18651624022002474", "facebook_post_id": null, "status": "publicado"},
  {"id": "P3", "tipo": "carrossel", "hora_prevista": "12:00", "publicado_em": "2026-12-14T12:02:24-03:00", "instagram_media_id": "18145684567624626", "facebook_post_id": null, "status": "publicado"},
- {"id": "R1", "tipo": "reel", "hora_prevista": "12:15", "publicado_em": "2026-12-14T12:02:24-03:00", "instagram_media_id": "18030254516870576", "facebook_post_id": null, "status": "publicado"}
+ {"id": "R1", "tipo": "reel", "hora_prevista": "12:15", "publicado_em": "2026-12-14T12:02:24-03:00", "instagram_media_id": "18030254516870576", "facebook_post_id": null, "status": "publicado"},
+ {"id": "S2", "tipo": "story", "hora_prevista": "13:00", "publicado_em": "2026-12-14T13:00:09-03:00", "instagram_media_id": "18174326743477771", "facebook_post_id": null, "status": "publicado"}
 ]
