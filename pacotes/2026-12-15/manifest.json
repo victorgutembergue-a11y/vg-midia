@@ -1,0 +1,72 @@
+[
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "15/12/2026",
+  "hora": "08:00",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-15_08h00_P1_post.jpg"
+  ],
+  "legenda": "Dezembro tem amigo secreto, confraternização e panetone.\nE tem também folha dobrada, fornecedor cobrando e o caixa pedindo socorro.\nMarca o sócio que já está mandando mensagem pro gerente do banco. 😅\n\n#empresario #empreendedorismo #vidadeempresario #humor #pequenasempresas"
+ },
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "15/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-15_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P2",
+  "tipo": "carrossel",
+  "data": "15/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "arquivos": [
+   "2026-12-15_12h00_P2_fio_01.jpg",
+   "2026-12-15_12h00_P2_fio_02.jpg",
+   "2026-12-15_12h00_P2_fio_03.jpg",
+   "2026-12-15_12h00_P2_fio_04.jpg",
+   "2026-12-15_12h00_P2_fio_05.jpg",
+   "2026-12-15_12h00_P2_fio_06.jpg",
+   "2026-12-15_12h00_P2_fio_07.jpg",
+   "2026-12-15_12h00_P2_fio_08.jpg"
+  ],
+  "legenda": "Se você riu, é porque já viveu.\nQual desses cards é a sua semana? Comenta o número.\nMarca quem vive isso todo mês (e manda pro sócio também).\n\n#vidadeempresario #empreendedorismo #donodeempresa #humor #pequenasempresas"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "15/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-15_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P3",
+  "tipo": "post",
+  "data": "15/12/2026",
+  "hora": "19:30",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-15_19h30_P3_post.jpg"
+  ],
+  "legenda": "Pró-labore não é luxo. É o salário de quem faz a empresa andar.\nPegar do caixa quando aperta não é salário, é susto. E sem um valor fixo você nem sabe se a empresa dá lucro de verdade.\nVocê tem salário fixo na sua empresa ou vive do \"o que sobrar\"?\n\n#prolabore #empreendedorismo #gestaofinanceira #empresario #pequenasempresas"
+ },
+ {
+  "id": "S3",
+  "tipo": "story",
+  "data": "15/12/2026",
+  "hora": "20:00",
+  "arquivos": [
+   "2026-12-15_20h00_S3_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
