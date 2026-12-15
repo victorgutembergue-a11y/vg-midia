@@ -34,5 +34,14 @@
   "instagram_media_id": "18175054486485206",
   "facebook_post_id": null,
   "status": "publicado"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "hora_prevista": "13:00",
+  "publicado_em": "13:00",
+  "instagram_media_id": "18133786562485737",
+  "facebook_post_id": null,
+  "status": "publicado"
  }
 ]
