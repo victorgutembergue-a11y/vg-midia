@@ -1,0 +1,72 @@
+[
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "16/12/2026",
+  "hora": "08:00",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-16_08h00_P1_post.jpg"
+  ],
+  "legenda": "O Pix da loja já pagou mercado, farmácia e até a pizza de sexta. 🍕\nDepois a gente olha o extrato e jura que a empresa não dá lucro.\nSeparar a conta da empresa da sua é o primeiro passo pra saber se o negócio anda de verdade.\nMarca o sócio que acha que o cartão da empresa é vale-alimentação. 😅\n\n#empresario #vidadeempresario #empreendedorismo #humor #pequenasempresas"
+ },
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "16/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-16_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P2",
+  "tipo": "carrossel",
+  "data": "16/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "arquivos": [
+   "2026-12-16_12h00_P2_fio_01.jpg",
+   "2026-12-16_12h00_P2_fio_02.jpg",
+   "2026-12-16_12h00_P2_fio_03.jpg",
+   "2026-12-16_12h00_P2_fio_04.jpg",
+   "2026-12-16_12h00_P2_fio_05.jpg",
+   "2026-12-16_12h00_P2_fio_06.jpg",
+   "2026-12-16_12h00_P2_fio_07.jpg",
+   "2026-12-16_12h00_P2_fio_08.jpg"
+  ],
+  "legenda": "Faturar R$ 50 mil e não sobrar nada. Acontece mais do que parece.\nO ponto de equilíbrio é o quanto sua empresa precisa vender no mês só pra pagar as contas. Abaixo dele, você paga pra abrir a porta. Acima dele, começa o lucro.\nA conta: custo fixo do mês ÷ margem de contribuição (o que sobra de cada venda depois do produto, do imposto e da taxa do cartão). Os números do carrossel são um exemplo redondo: faça com os seus.\nVocê sabe o ponto de equilíbrio da sua empresa? Comenta \"sei\" ou \"vou calcular hoje\".\n\n#pontodeequilibrio #gestaofinanceira #empreendedorismo #pequenasempresas #fluxodecaixa"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "16/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-16_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P3",
+  "tipo": "post",
+  "data": "16/12/2026",
+  "hora": "19:30",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-16_19h30_P3_post.jpg"
+  ],
+  "legenda": "Prateleira cheia dá até orgulho. Até chegar o boleto do fornecedor.\nProduto parado já foi pago, ocupa espaço e pode sair de moda. Vale olhar o que não vende há 90 dias e transformar em kit ou promoção com a conta feita.\nTem produto aí que está morando na sua loja sem pagar aluguel? Conta aqui qual é.\n\n#estoque #gestaofinanceira #empresario #varejo #pequenasempresas"
+ },
+ {
+  "id": "S3",
+  "tipo": "story",
+  "data": "16/12/2026",
+  "hora": "20:00",
+  "arquivos": [
+   "2026-12-16_20h00_S3_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
