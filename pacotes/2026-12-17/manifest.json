@@ -1,0 +1,72 @@
+[
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "17/12/2026",
+  "hora": "08:00",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-17_08h00_P1_post.jpg"
+  ],
+  "legenda": "Vender em 10x sem juros é lindo. Até o boleto do fornecedor chegar, à vista. 😅\nO cliente paga em parcelas, você recebe em parcelas e o fornecedor quer tudo agora.\nMarca o sócio que já parcelou até o cafezinho e ainda achou bom negócio.\n\n#empresario #vidadeempresario #empreendedorismo #humor #pequenasempresas"
+ },
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "17/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-17_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P2",
+  "tipo": "carrossel",
+  "data": "17/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "arquivos": [
+   "2026-12-17_12h00_P2_fio_01.jpg",
+   "2026-12-17_12h00_P2_fio_02.jpg",
+   "2026-12-17_12h00_P2_fio_03.jpg",
+   "2026-12-17_12h00_P2_fio_04.jpg",
+   "2026-12-17_12h00_P2_fio_05.jpg",
+   "2026-12-17_12h00_P2_fio_06.jpg",
+   "2026-12-17_12h00_P2_fio_07.jpg",
+   "2026-12-17_12h00_P2_fio_08.jpg"
+  ],
+  "legenda": "Parte 2, porque a vida de dono de empresa não cabe num carrossel só. 😂\nDo boleto que tira o sono às 3h ao \"faz um precinho e parcela em 12x\".\nQual desses é a sua semana? Comenta o número.\nMarca quem vive isso todo mês (e manda pro sócio também).\n\n#vidadeempresario #donodeempresa #empreendedorismo #humor #pequenasempresas"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "17/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-17_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P3",
+  "tipo": "post",
+  "data": "17/12/2026",
+  "hora": "19:30",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-17_19h30_P3_post.jpg"
+  ],
+  "legenda": "Venda bonita não paga boleto. Dinheiro na conta paga.\nVocê vende no cartão e recebe daqui a 30 dias, mas o aluguel, o fornecedor e a folha vencem antes.\nEsse buraco entre vender e receber tem nome: capital de giro. Quem não olha pra ele vende bem e mesmo assim fica sem dinheiro.\nNa sua empresa, o dinheiro entra antes ou depois das contas vencerem? Conta aqui.\n\n#capitaldegiro #fluxodecaixa #gestaofinanceira #empresario #pequenasempresas"
+ },
+ {
+  "id": "S3",
+  "tipo": "story",
+  "data": "17/12/2026",
+  "hora": "20:00",
+  "arquivos": [
+   "2026-12-17_20h00_S3_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
