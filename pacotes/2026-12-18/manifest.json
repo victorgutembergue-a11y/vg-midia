@@ -1,0 +1,72 @@
+[
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "18/12/2026",
+  "hora": "08:00",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-18_08h00_P1_post.jpg"
+  ],
+  "legenda": "Ser dono é lindo. Até o dia 20 chegar. 😅\n\nO cliente pode sumir, a venda pode cair, o mês pode ser fraco. O DAS não quer saber: vence igual.\n\nMarca aquele amigo que pediu demissão pra \"ser o próprio chefe\" e descobriu que o chefe agora é a Receita.\n\n#empresario #vidadeempresario #empreendedorismo #humor #pequenasempresas"
+ },
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "18/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-18_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P2",
+  "tipo": "carrossel",
+  "data": "18/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "arquivos": [
+   "2026-12-18_12h00_P2_fio_01.jpg",
+   "2026-12-18_12h00_P2_fio_02.jpg",
+   "2026-12-18_12h00_P2_fio_03.jpg",
+   "2026-12-18_12h00_P2_fio_04.jpg",
+   "2026-12-18_12h00_P2_fio_05.jpg",
+   "2026-12-18_12h00_P2_fio_06.jpg",
+   "2026-12-18_12h00_P2_fio_07.jpg",
+   "2026-12-18_12h00_P2_fio_08.jpg"
+  ],
+  "legenda": "Kit de Natal vendendo bem não quer dizer kit de Natal dando lucro. 🎁\n\nNo exemplo do carrossel, o kit parece custar R$ 33, mas com caixa, laço, cartão, imposto e maquininha a conta muda: de R$ 69,90 sobram R$ 18,91. E é daí que ainda sai o aluguel e o salário. Os números são de exemplo: troque pelos seus.\n\nVocê já fez essa conta no seu kit ou só somou os produtos? Comenta aqui.\n\nSalva e manda pra quem está montando kit agora.\n\n#kitdenatal #precificacao #margemdelucro #empreendedorismo #pequenasempresas"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "18/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-18_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P3",
+  "tipo": "post",
+  "data": "18/12/2026",
+  "hora": "19:30",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-18_19h30_P3_post.jpg"
+  ],
+  "legenda": "Empresa não quebra num dia. Quebra devagar, enquanto o dono está ocupado demais pra olhar.\n\nTrês números, 10 minutos, toda semana: quanto vendeu, quanto sobrou de cada venda e quanto tem em caixa para o próximo mês. Quem olha isso toda segunda vê o problema chegando.\n\nE você, olha os números toda semana ou só quando o boleto aperta? Conta aqui.\n\n#gestaofinanceira #fluxodecaixa #empresario #empreendedorismo #pequenasempresas"
+ },
+ {
+  "id": "S3",
+  "tipo": "story",
+  "data": "18/12/2026",
+  "hora": "20:00",
+  "arquivos": [
+   "2026-12-18_20h00_S3_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
