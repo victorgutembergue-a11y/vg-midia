@@ -16,5 +16,23 @@
   "instagram_media_id": null,
   "facebook_post_id": null,
   "status": "erro: Windsor.ai sem conta do Instagram configurada (No instagram accounts are configured; selecionar a conta em onboard.windsor.ai?datasource=instagram). Falhou 2x às 09:00 e 09:01."
+ },
+ {
+  "id": "P2",
+  "tipo": "carrossel",
+  "hora_prevista": "12:00",
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "facebook_post_id": null,
+  "status": "erro: Windsor.ai sem conta do Instagram configurada (No instagram accounts are configured; selecionar a conta em onboard.windsor.ai?datasource=instagram). Falhou 2x às 12:00 e 12:01."
+ },
+ {
+  "id": "R1",
+  "tipo": "reel",
+  "hora_prevista": "12:15",
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "facebook_post_id": null,
+  "status": "erro: Windsor.ai sem conta do Instagram configurada (No instagram accounts are configured; selecionar a conta em onboard.windsor.ai?datasource=instagram). Falhou 2x às 12:01 e 12:02."
  }
 ]
