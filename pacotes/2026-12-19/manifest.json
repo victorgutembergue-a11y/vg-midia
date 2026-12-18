@@ -1,0 +1,72 @@
+[
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "19/12/2026",
+  "hora": "08:00",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-19_08h00_P1_post.jpg"
+  ],
+  "legenda": "Toda empresa tem reserva de emergência. Algumas ficam na conta. Outras ficam no limite do banco. 😅\n\nReserva de verdade começa assim: some o custo fixo de um mês e guarde um pouco de toda venda, numa conta separada.\n\nMarca o sócio que chama o cheque especial de \"dinheiro da empresa\".\n\n#empresario #vidadeempresario #empreendedorismo #humor #pequenasempresas"
+ },
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "19/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-19_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P2",
+  "tipo": "carrossel",
+  "data": "19/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "arquivos": [
+   "2026-12-19_12h00_P2_fio_01.jpg",
+   "2026-12-19_12h00_P2_fio_02.jpg",
+   "2026-12-19_12h00_P2_fio_03.jpg",
+   "2026-12-19_12h00_P2_fio_04.jpg",
+   "2026-12-19_12h00_P2_fio_05.jpg",
+   "2026-12-19_12h00_P2_fio_06.jpg",
+   "2026-12-19_12h00_P2_fio_07.jpg",
+   "2026-12-19_12h00_P2_fio_08.jpg"
+  ],
+  "legenda": "Parte 3, edição de dezembro. 🎄 Do fornecedor que responde com áudio de 4 minutos à tia perguntando na ceia se a empresa \"tá bombando\".\n\nQual desses é o seu sábado? Comenta o número.\n\nMarca quem vai passar o sábado trabalhando (e manda pro sócio também).\n\n#vidadeempresario #donodeempresa #empreendedorismo #humor #pequenasempresas"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "19/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-19_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P3",
+  "tipo": "post",
+  "data": "19/12/2026",
+  "hora": "19:30",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-19_19h30_P3_post.jpg"
+  ],
+  "legenda": "Antes de pegar dinheiro emprestado, uma pergunta: ele vai voltar?\n\nMáquina que aumenta a produção ou estoque que já tem cliente esperando pode ser ferramenta. Cheque especial pagando conta que já passou é armadilha.\n\nE você, já pegou uma dívida que virou ferramenta ou uma que virou armadilha? Conta aqui.\n\n#gestaofinanceira #dividas #empresario #empreendedorismo #pequenasempresas"
+ },
+ {
+  "id": "S3",
+  "tipo": "story",
+  "data": "19/12/2026",
+  "hora": "20:00",
+  "arquivos": [
+   "2026-12-19_20h00_S3_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
