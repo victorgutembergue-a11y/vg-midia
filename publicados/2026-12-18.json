@@ -43,5 +43,14 @@
   "instagram_media_id": null,
   "facebook_post_id": null,
   "status": "erro: Windsor.ai sem conta do Instagram configurada (No instagram accounts are configured; selecionar a conta em onboard.windsor.ai?datasource=instagram). Falhou 2x às 13:00 e 13:01."
+ },
+ {
+  "id": "P3",
+  "tipo": "post",
+  "hora_prevista": "19:30",
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "facebook_post_id": null,
+  "status": "erro: Windsor.ai sem conta do Instagram configurada (No instagram accounts are configured; selecionar a conta em onboard.windsor.ai?datasource=instagram). Falhou 2x às 19:30 e 19:31."
  }
 ]
