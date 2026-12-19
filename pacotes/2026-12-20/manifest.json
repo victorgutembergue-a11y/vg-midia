@@ -1,0 +1,72 @@
+[
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "20/12/2026",
+  "hora": "08:00",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-20_08h00_P1_post.jpg"
+  ],
+  "legenda": "Domingo sagrado. Até a primeira notificação do WhatsApp da loja. 😅\n\nO dono até tenta descansar, mas a cabeça fica fazendo conta de segunda-feira.\n\nMarca aquele amigo que jura que domingo não abre a planilha.\n\n#empresario #vidadeempresario #empreendedorismo #humor #pequenasempresas"
+ },
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "20/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-20_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P2",
+  "tipo": "carrossel",
+  "data": "20/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "arquivos": [
+   "2026-12-20_12h00_P2_fio_01.jpg",
+   "2026-12-20_12h00_P2_fio_02.jpg",
+   "2026-12-20_12h00_P2_fio_03.jpg",
+   "2026-12-20_12h00_P2_fio_04.jpg",
+   "2026-12-20_12h00_P2_fio_05.jpg",
+   "2026-12-20_12h00_P2_fio_06.jpg",
+   "2026-12-20_12h00_P2_fio_07.jpg",
+   "2026-12-20_12h00_P2_fio_08.jpg"
+  ],
+  "legenda": "Vai contratar em 2027? Faz essa conta antes de assinar a carteira.\n\nO salário é só o começo: tem 13º, férias com 1/3 e FGTS de 8% todo mês. E a vaga precisa trazer venda suficiente para se pagar. No exemplo do carrossel, quem custa R$ 3.000 precisa gerar R$ 10.000 de venda a mais só para empatar.\n\nComenta CALCULADORA que eu te mando a calculadora de custo de funcionário. E você, vai abrir vaga em 2027?\n\n#empreendedorismo #contratacao #gestaodepessoas #pequenasempresas #custodefuncionario"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "20/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-20_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P3",
+  "tipo": "post",
+  "data": "20/12/2026",
+  "hora": "19:30",
+  "cor_grid": "branco",
+  "arquivos": [
+   "2026-12-20_19h30_P3_post.jpg"
+  ],
+  "legenda": "Virar o ano não muda a empresa. Mudar o jeito de tocar, sim.\n\nSe o caixa continuar misturado, o preço continuar no chute e o dono continuar fazendo tudo sozinho, janeiro vai ser só dezembro com outro número no calendário.\n\nQual é a decisão que você vai tomar para janeiro? Conta aqui.\n\n#empreendedorismo #empresario #planejamento #pequenasempresas #negocios"
+ },
+ {
+  "id": "S3",
+  "tipo": "story",
+  "data": "20/12/2026",
+  "hora": "20:00",
+  "arquivos": [
+   "2026-12-20_20h00_S3_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
