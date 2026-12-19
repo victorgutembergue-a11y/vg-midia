@@ -1,0 +1,24 @@
+[
+  {
+    "id": "R1",
+    "tipo": "reel",
+    "data": "20/12/2026",
+    "hora": "12:15",
+    "arquivos": [
+      "12h15_reel.mp4"
+    ],
+    "capa": "12h15_reel_capa.jpg",
+    "legenda": "Quanto a sua conta de luz subiu em 2026? Chuta aí antes de ler. 👇\n\nEm média, a conta de luz no Brasil subiu 9,3% em 2026, quase o dobro da inflação projetada para o ano (IPCA de 5,2%). Na tarifa residencial, o preço médio do MWh foi de R$ 788 para R$ 849 (+7,7%). E R$ 57,1 bilhões em subsídios foram bancados pelo setor elétrico nos 12 meses até novembro.\n\nFonte: boletim da Aneel, via Folhapress (18/12/2026).\n\nNa sua empresa, a conta de luz entra no cálculo do preço ou fica de fora? Conta aqui.\n\nMarca quem esquece o ar ligado no fim de semana.\n\n#contadeluz #energia #custos #empreendedorismo #inflacao"
+  },
+  {
+    "id": "R2",
+    "tipo": "reel",
+    "data": "20/12/2026",
+    "hora": "20:15",
+    "arquivos": [
+      "20h15_reel.mp4"
+    ],
+    "capa": "20h15_reel_capa.jpg",
+    "legenda": "Quanto o governo arrecada por segundo? Chuta aí antes de ler. 👇\n\nEm novembro de 2026, a arrecadação federal foi de R$ 253,9 bilhões, recorde para o mês desde 1995 e 6,84% acima da inflação. Dividindo pelos segundos do mês, dá quase R$ 98 mil por segundo (conta feita com os dados da Receita). De janeiro a novembro, já são R$ 2,899 trilhões. O que mais cresceu foram o IRPJ e a CSLL, os impostos sobre o lucro das empresas: alta real de 31,4%, parte dela com pagamentos atípicos.\n\nFonte: Receita Federal (18/12/2026), via Metrópoles, Gazeta do Povo e Estadão Conteúdo.\n\nNa sua empresa, o imposto é separado no dia da venda ou só no dia da guia? Conta aqui.\n\nManda pra quem acha que faturamento é lucro.\n\n#impostos #receitafederal #empreendedorismo #gestaofinanceira #pequenasempresas"
+  }
+]
