@@ -1,0 +1,41 @@
+[
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "22/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-22_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P1",
+  "tipo": "carrossel",
+  "data": "22/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "pilar": "Marketing digital",
+  "arquivos": [
+   "2026-12-22_12h00_P1_fio_01.jpg",
+   "2026-12-22_12h00_P1_fio_02.jpg",
+   "2026-12-22_12h00_P1_fio_03.jpg",
+   "2026-12-22_12h00_P1_fio_04.jpg",
+   "2026-12-22_12h00_P1_fio_05.jpg",
+   "2026-12-22_12h00_P1_fio_06.jpg",
+   "2026-12-22_12h00_P1_fio_07.jpg",
+   "2026-12-22_12h00_P1_fio_08.jpg"
+  ],
+  "legenda": "Postou, conferiu o alcance três vezes e só a sua mãe viu? Calma, tem explicação.\n\nO chefe do Instagram, Adam Mosseri, já contou quais sinais mais pesam: tempo assistido, curtidas e envios no direct. E ele manda olhar curtidas e envios por alcance, não o total. Não adianta mil pessoas verem e ninguém reagir.\n\nAqui no meu perfil eu senti na pele. Na semana em que postei 28 vezes, cada post alcançou 21 contas em média. Quando caí para 16, subiu para 35. E os posts com legenda de uma linha ficaram em 12.\n\nPor isso agora é menos post e mais post que dá vontade de mandar para alguém. Inclusive este. 😅\n\nQual desses 6 motivos você já cometeu essa semana? Comenta o número.\n\n#marketingdigital #instagramparanegocios #algoritmodoinstagram #empreendedorismo #empresario"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "22/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-22_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
