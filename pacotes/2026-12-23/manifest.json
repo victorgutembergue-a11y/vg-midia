@@ -1,0 +1,34 @@
+[
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "23/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-23_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "23/12/2026",
+  "hora": "12:00",
+  "cor_grid": "branco",
+  "pilar": "IA nos negócios",
+  "arquivos": [
+   "2026-12-23_12h00_P1_post.jpg"
+  ],
+  "legenda": "IA não substitui o dono. Mas aquela planilha que você jurou abrir toda segunda já pode se aposentar. 😅\n\nAqui nas minhas empresas, a IA faz o trabalho chato: resume as vendas do mês, lembra prazo de boleto e responde o cliente que pergunta pela décima vez o horário de funcionamento. Coisa que antes ficava para \"depois\", e o depois nunca chegava.\n\nAgora, preço, contratação, desconto e corte de gasto continuam comigo. E a IA erra: se você pedir um resumo e não conferir, ela te entrega número trocado com toda a confiança do mundo.\n\nA IA faz o braçal. A decisão continua sendo do dono.\n\nQue tarefa da sua empresa você passaria hoje para a IA? Comenta aqui.\n\n#inteligenciaartificial #empresario #iaparanegocios #gestaoempresarial #vidadeempresario"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "23/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-23_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
