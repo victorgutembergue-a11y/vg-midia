@@ -1,0 +1,41 @@
+[
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "24/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-24_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P1",
+  "tipo": "carrossel",
+  "data": "24/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "pilar": "IA nos negócios",
+  "arquivos": [
+   "2026-12-24_12h00_P1_fio_01.jpg",
+   "2026-12-24_12h00_P1_fio_02.jpg",
+   "2026-12-24_12h00_P1_fio_03.jpg",
+   "2026-12-24_12h00_P1_fio_04.jpg",
+   "2026-12-24_12h00_P1_fio_05.jpg",
+   "2026-12-24_12h00_P1_fio_06.jpg",
+   "2026-12-24_12h00_P1_fio_07.jpg",
+   "2026-12-24_12h00_P1_fio_08.jpg"
+  ],
+  "legenda": "Hoje você é Papai Noel, caixa e estoquista. Em janeiro, deixa a IA fazer pelo menos uma parte. 😅\n\nNão é coisa de empresa grande. Segundo o Sebrae, 52% dos pequenos negócios usaram IA nas duas semanas antes da entrevista. E, entre quem usa IA no marketing, 74% criam imagem e vídeo e 65% escrevem texto com ela.\n\nNas minhas empresas, ela responde a pergunta repetida do WhatsApp, resume o fechamento do mês e rascunha texto de produto. Eu confiro tudo antes, porque a IA erra com toda a confiança do mundo.\n\nAgora, desconto, reclamação séria e decisão sobre pessoas continuam comigo.\n\nSalve e teste uma por semana em janeiro. Qual dessas 6 você testaria primeiro? Comenta o número.\n\n#inteligenciaartificial #iaparanegocios #empresario #varejo #pequenasempresas"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "24/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-24_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
