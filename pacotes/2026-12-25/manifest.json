@@ -1,0 +1,34 @@
+[
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "25/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-25_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "25/12/2026",
+  "hora": "12:00",
+  "cor_grid": "branco",
+  "pilar": "Marketing digital",
+  "arquivos": [
+   "2026-12-25_12h00_P1_post.jpg"
+  ],
+  "legenda": "Postei a promoção de Natal e fiquei atualizando a tela. 😅\n\nAlcance: minha mãe, minha tia e eu mesmo, conferindo se o post tinha saído mesmo. Todo dono já passou por isso: caprichou na arte, escreveu a legenda, e o algoritmo entregou só para a família.\n\nO detalhe é que alcance não vem só de curtida. O próprio Instagram já disse que post enviado por DM é um dos sinais que mais ajudam a chegar em quem ainda não te segue.\n\nOu seja: promoção pura ninguém manda para ninguém. Agora, um post engraçado, útil ou daqueles que a pessoa pensa \"isso é a cara do fulano\"... esse viaja. Antes de postar, pergunte: alguém mandaria isso para um amigo?\n\nE aí, quem é o maior engajamento do seu perfil: mãe, tia ou sócio? Comenta aqui. 👇\n\n#marketingdigital #instagramparanegocios #empresario #vidadeempresario #feliznatal"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "25/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-25_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
