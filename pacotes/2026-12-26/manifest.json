@@ -1,0 +1,41 @@
+[
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "26/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-26_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P1",
+  "tipo": "carrossel",
+  "data": "26/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "pilar": "Renda e negócios na internet",
+  "arquivos": [
+   "2026-12-26_12h00_P1_fio_01.jpg",
+   "2026-12-26_12h00_P1_fio_02.jpg",
+   "2026-12-26_12h00_P1_fio_03.jpg",
+   "2026-12-26_12h00_P1_fio_04.jpg",
+   "2026-12-26_12h00_P1_fio_05.jpg",
+   "2026-12-26_12h00_P1_fio_06.jpg",
+   "2026-12-26_12h00_P1_fio_07.jpg",
+   "2026-12-26_12h00_P1_fio_08.jpg"
+  ],
+  "legenda": "Ter loja e não vender online em 2027 é deixar a porta dos fundos fechada. Mas abrir no susto também queima dinheiro. 😅\n\nMuita gente começa pelo fim: paga anúncio, cadastra o estoque inteiro e coloca frete grátis em tudo. No primeiro mês descobre que vendeu e pagou para vender.\n\nO caminho mais barato é testar antes. Catálogo do WhatsApp Business e Perfil da Empresa no Google são grátis. Escolha os 10 produtos que mais saem no balcão, refaça o preço com taxa, embalagem e frete, tire foto com luz da janela e anote tudo por 30 dias.\n\nSó depois disso vale pensar em anúncio ou marketplace. Aí você já sabe qual produto vende e quanto sobra em cada pedido.\n\nSalve e mande para quem tem loja e ainda não vende online. Qual seria o seu passo 1? Comenta aqui.\n\n#lojafisica #vendasonline #empreendedorismo #pequenasempresas #whatsappbusiness"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "26/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-26_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
