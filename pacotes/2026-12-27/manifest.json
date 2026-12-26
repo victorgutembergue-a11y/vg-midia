@@ -1,0 +1,34 @@
+[
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "27/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-27_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "27/12/2026",
+  "hora": "12:00",
+  "cor_grid": "branco",
+  "pilar": "Renda e negócios na internet",
+  "arquivos": [
+   "2026-12-27_12h00_P1_post.jpg"
+  ],
+  "legenda": "Vender online não é abrir uma loja virtual. É abrir uma segunda loja. 😅\n\nMuita gente acha que o site vende sozinho. Sobe as fotos, coloca o link na bio e espera o dinheiro cair.\n\nAí chega o primeiro pedido. Alguém tem que responder a mensagem, separar o produto, embalar, levar no correio e explicar por que atrasou. Depois vem a troca do tamanho errado.\n\nNa minha loja aprendi isso rápido: o online tem atendimento, estoque, entrega e troca, igual ao balcão. Só muda o endereço. Se ninguém cuida, o cliente some do mesmo jeito.\n\nAntes de abrir a loja virtual, decida quem vai ser o dono dela no dia a dia.\n\nE você, já vende online ou ainda só no balcão? Comenta aqui. 👇\n\n#vendasonline #lojafisica #empreendedorismo #vidadeempresario #ecommerce"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "27/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-27_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
