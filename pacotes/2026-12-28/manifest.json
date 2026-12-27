@@ -1,0 +1,41 @@
+[
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "28/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-28_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P1",
+  "tipo": "carrossel",
+  "data": "28/12/2026",
+  "hora": "12:00",
+  "cor_grid": "preto",
+  "pilar": "IA nos negócios",
+  "arquivos": [
+   "2026-12-28_12h00_P1_fio_01.jpg",
+   "2026-12-28_12h00_P1_fio_02.jpg",
+   "2026-12-28_12h00_P1_fio_03.jpg",
+   "2026-12-28_12h00_P1_fio_04.jpg",
+   "2026-12-28_12h00_P1_fio_05.jpg",
+   "2026-12-28_12h00_P1_fio_06.jpg",
+   "2026-12-28_12h00_P1_fio_07.jpg",
+   "2026-12-28_12h00_P1_fio_08.jpg"
+  ],
+  "legenda": "Todo fim de ano é igual: o dono promete fazer o balanço e janeiro chega antes da planilha. 😅\n\nA boa notícia é que a IA ajuda muito nessa parte chata. Você exporta as vendas do ano, apaga os dados dos clientes e pergunta o que importa: o que mais vendeu, o que ficou parado, qual foi o melhor e o pior mês e quais custos subiram.\n\nSegundo o Sebrae, só 29% dos pequenos negócios usam IA com frequência no marketing, e outros 22% só fizeram testes. Fechar o ano é um bom primeiro uso de verdade.\n\nSó não pule o passo 5: confira 3 números na mão. A IA erra conta com a maior confiança do mundo. E a decisão de janeiro continua sendo sua.\n\nSalve para fazer ainda esta semana. Qual número da sua empresa você mais tem medo de olhar: vendas, estoque ou despesas? Comenta aqui.\n\nFonte: Sebrae, Pulso dos Pequenos Negócios, 13ª edição (nov/2026).\n\n#inteligenciaartificial #iaparanegocios #empreendedorismo #pequenasempresas #gestao"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "28/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-28_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
