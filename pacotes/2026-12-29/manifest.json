@@ -1,0 +1,34 @@
+[
+ {
+  "id": "S1",
+  "tipo": "story",
+  "data": "29/12/2026",
+  "hora": "09:00",
+  "arquivos": [
+   "2026-12-29_09h00_S1_story.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "P1",
+  "tipo": "post",
+  "data": "29/12/2026",
+  "hora": "12:00",
+  "cor_grid": "branco",
+  "pilar": "Marketing digital",
+  "arquivos": [
+   "2026-12-29_12h00_P1_post.jpg"
+  ],
+  "legenda": "Impulsionar post sem escolher o público é pagar para o algoritmo adivinhar. 😅\n\nCena clássica de dono de loja: coloca R$ 50, deixa tudo no automático e vai dormir feliz. No outro dia, aparecem curtidas de gente de outro estado, que nunca vai passar na porta da loja. Mensagem de cliente, nenhuma.\n\nO botão de impulsionar não é o vilão. O problema é não dizer para quem é. Numa loja física, comece marcando a região em volta da loja e escolha como objetivo receber mensagens, não curtidas. Curtida não paga boleto.\n\nE antes de pôr dinheiro, veja qual post já foi bem de graça. Anúncio acelera o que já funciona, não salva post fraco.\n\nVocê já impulsionou um post e se arrependeu? Conta aqui o que aconteceu. 👇\n\n#marketingdigital #anuncios #instagramparanegocios #lojafisica #vidadeempresario"
+ },
+ {
+  "id": "S2",
+  "tipo": "story",
+  "data": "29/12/2026",
+  "hora": "13:00",
+  "arquivos": [
+   "2026-12-29_13h00_S2_story.jpg"
+  ],
+  "legenda": ""
+ }
+]
